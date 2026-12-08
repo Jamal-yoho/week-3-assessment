@@ -1,0 +1,47 @@
+text,category
+My payment was deducted twice,Billing
+I need a refund for my order,Billing
+My invoice amount is incorrect,Billing
+Payment failed during checkout,Billing
+I was charged an extra fee,Billing
+Where can I download my invoice,Billing
+My credit card was charged twice,Billing
+I need help with billing,Billing
+Refund is not received,Billing
+My subscription payment failed,Billing
+The invoice has wrong details,billing
+I want to update my payment method,BILLING
+I was charged but order is missing,Billing
+My laptop application is crashing,Technical
+The website is not loading,Technical
+I cannot connect to the server,Technical
+Application shows an error message,Technical
+My internet connection is not working,Technical
+The software is running slowly,Technical
+I cannot upload my document,Technical
+The application stopped working,Technical
+I am facing a login error,Technical
+The website keeps freezing,Technical
+My system is showing a technical error,technical
+The app crashes when I open it,TECHNICAL
+The page displays a server error,Technical
+The application is not responding,Technical
+I forgot my account password,Account
+I cannot log in to my account,Account
+Please help me reset my password,Account
+My account has been locked,Account
+I want to change my email address,Account
+I cannot verify my account,Account
+My profile information is incorrect,Account
+How can I update my phone number,Account
+My account access is blocked,Account
+I need help with account settings,account
+I want to update my personal details,ACCOUNT
+My payment was deducted twice,Billing
+The website is not loading,Technical
+I forgot my account password,Account
+,Billing
+My payment is pending,
+,Technical
+My account is inactive,
+,Account
